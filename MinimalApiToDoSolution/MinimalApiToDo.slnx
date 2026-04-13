@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MinimalApiToDo.Tests/MinimalApiToDo.Tests.csproj" />
+  <Project Path="MinimalApiToDo/MinimalApiToDo.csproj" />
+</Solution>

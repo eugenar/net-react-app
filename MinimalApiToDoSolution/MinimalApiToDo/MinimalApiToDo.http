@@ -1,0 +1,6 @@
+@MinimalApiToDo_HostAddress = http://localhost:5070
+
+GET {{MinimalApiToDo_HostAddress}}/todos/
+Accept: application/json
+
+###
