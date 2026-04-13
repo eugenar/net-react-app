@@ -1,0 +1,84 @@
+# Visual Studio caches
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+**/bin/
+**/obj/
+**/out/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Dotnet user files
+*.user
+*.userosscache
+*.suo
+*.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# npm / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Vite / React
+dist/
+.env
+.env.*
+
+# Test and coverage
+coverage/
+.vitest/
+
+# MacOS
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Ignore generated files
+**/*.db
+**/*.db-journal
+
+# Editor directories and files
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Docker
+docker-compose.override.yml
+
+# Temporary files
+.tmp/
